@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="dgpIconTitle dgpIconDesc">
+  <title id="dgpIconTitle">DGPro icon</title>
+  <desc id="dgpIconDesc">Transparent DGPro mark with a terminal shell prompt and tagline</desc>
+  <defs>
+    <linearGradient id="dgpIconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#D946EF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- shell prompt, matching the original logo -->
+  <text x="165.2" y="512" font-family="Menlo, Consolas, monospace" font-weight="700" font-size="110"
+        letter-spacing="-2" fill="#22C55E" text-anchor="start" dominant-baseline="central">&gt;_</text>
+
+  <!-- DGPro wordmark -->
+  <text x="324.5" y="512" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="150"
+        letter-spacing="-1" text-anchor="start" dominant-baseline="central">
+    <tspan fill="#00E5FF">DG</tspan><tspan fill="url(#dgpIconGrad)">Pro</tspan>
+  </text>
+
+  <!-- tagline -->
+  <text x="512" y="660" font-family="Arial, Helvetica, sans-serif" font-weight="500" font-size="44"
+        letter-spacing="8" text-anchor="middle" fill="#2DD4BF" opacity="0.85">AUTOMATE · DEPLOY · SCALE</text>
+</svg>
